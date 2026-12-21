@@ -231,6 +231,9 @@ function onScroll() {
 addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
 addEventListener('resize', onScroll);
 
+/* ---------- Çekiçli cüce ---------- */
+import('./pet.js').then((m) => m.mountPet({ reduced }));
+
 /* ---------- E-postayı kopyala ---------- */
 const copyStatus = $('#copy-status');
 $$('.copy').forEach((b) => b.addEventListener('click', async () => {
