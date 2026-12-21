@@ -274,8 +274,8 @@ html[lang="en"] .seg-i { transform: translateX(100%); }
 
 /* ---------- Neye önem veririm: kaydırdıkça yanan kelimeler ---------- */
 /* Cüce menünün ve üst çubuğun altında kalır, tıklamaları engellemez */
-.pet { position: fixed; left: 0; bottom: 0; z-index: 50; width: 110px; height: 100px; image-rendering: pixelated; pointer-events: none; }
-@media (max-width: 760px) { .pet { width: 66px; height: 60px; } }
+.pet { position: fixed; left: 0; bottom: 0; z-index: 50; width: 210px; height: 150px; image-rendering: pixelated; pointer-events: none; transform-origin: 45.238% 50%; }
+@media (max-width: 760px) { .pet { width: 126px; height: 90px; } }
 @media print { .pet { display: none; } }
 
 .why-l { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
