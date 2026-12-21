@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Muhammet Emre Kemancı · Yazılım geliştirici</title>
+  <meta name="description" content="Muhammet Emre Kemancı, İstanbul'da yazılım geliştirici: entegrasyon, deploy ve canlı ortam desteği. Projeler, deneyim, eğitim ve CV.">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Muhammet Emre Kemancı · Yazılım geliştirici">
+  <meta property="og:description" content="Entegrasyon, deploy ve canlı ortam desteği. Projeler, deneyim, eğitim ve CV.">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:url" content="https://emrekemanci.dev/">
+  <meta property="og:image" content="https://emrekemanci.dev/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Piksel Emre ve 'Yazılım geliştirici: entegrasyon, deploy ve canlı ortam desteği' yazısı">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://emrekemanci.dev/og.png">
+  <link rel="canonical" href="https://emrekemanci.dev/">
+  <meta name="theme-color" content="#0b0c0a">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8' shape-rendering='crispEdges'%3E%3Crect width='8' height='8' fill='%230b0c0a'/%3E%3Crect x='2' y='1' width='4' height='2' fill='%231b1513'/%3E%3Crect x='2' y='3' width='4' height='3' fill='%23d9a079'/%3E%3Crect x='2' y='3' width='2' height='1' fill='%23cdf24f'/%3E%3Crect x='4' y='3' width='2' height='1' fill='%23cdf24f'/%3E%3C/svg%3E">
+  <script>
+    // Dil, ilk boyamadan önce seçilir: önce kayıtlı tercih, yoksa tarayıcı dili.
+    (function () {
+      var d = document.documentElement, l;
+      try { l = localStorage.getItem('lang'); } catch (e) {}
+      if (l !== 'tr' && l !== 'en') l = /^tr\b/i.test(navigator.language || '') ? 'tr' : 'en';
+      d.lang = l;
+      d.classList.add('js');
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Silkscreen&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="modulepreload" href="js/sprite.js">
+  <link rel="modulepreload" href="js/pixel.js">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Muhammet Emre Kemancı",
+    "url": "https://emrekemanci.dev/",
+    "image": "https://emrekemanci.dev/og.png",
+    "jobTitle": "Yazılım Geliştirici",
+    "description": "Entegrasyon, deploy ve canlı ortam desteği",
+    "email": "mailto:k.emre.k25@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "İstanbul", "addressCountry": "TR" },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "İstanbul Üniversitesi" },
+      { "@type": "CollegeOrUniversity", "name": "Bolu Abant İzzet Baysal Üniversitesi" }
+    ],
+    "sameAs": [
+      "https://github.com/emrekemanc",
+      "https://www.linkedin.com/in/muhammet-emre-kemanci",
+      "https://medium.com/@k.emre.k25"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#icerik"><span lang="tr">İçeriğe geç</span><span lang="en">Skip to content</span></a>
+  <canvas id="wipe" class="wipe" aria-hidden="true"></canvas>
+
+  <header class="nav">
+    <a href="#top" class="brand" data-t-aria="home">
+      <canvas class="brand-face" width="16" height="16" aria-hidden="true"></canvas>
+      <span class="brand-n">emre<b class="acid">▪</b>kemancı</span>
+    </a>
+    <div class="nav-r">
+      <div class="seg" role="group" data-t-aria="language">
+        <span class="seg-i" aria-hidden="true"></span>
+        <button type="button" data-set-lang="tr" aria-pressed="true">TR</button>
+        <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a href="#iletisim" class="btn btn-acid nav-cta"><span lang="tr">İletişim</span><span lang="en">Contact</span></a>
+      <button type="button" class="burger" id="burger" aria-expanded="false" aria-controls="menu" data-t-aria="menuOpen"><i></i><i></i></button>
+    </div>
+  </header>
+
+  <nav id="menu" class="menu" data-t-aria="menu" hidden>
+    <ol>
+      <li><a href="#hakkimda"><span class="px">01</span><span lang="tr">Hakkımda</span><span lang="en">About</span></a></li>
+      <li><a href="#projeler"><span class="px">02</span><span lang="tr">Projeler</span><span lang="en">Projects</span></a></li>
+      <li><a href="#hobiler"><span class="px">03</span><span lang="tr">Hobiler</span><span lang="en">Hobbies</span></a></li>
+      <li><a href="#iletisim"><span class="px">04</span><span lang="tr">İletişim</span><span lang="en">Contact</span></a></li>
+    </ol>
+    <p class="menu-foot px">İstanbul · GMT+3 · <span id="clock">--:--</span></p>
+  </nav>
+
+  <div class="site">
+  <main id="icerik" class="page">
+    <!-- GİRİŞ -->
+    <section class="hero frame" id="top">
+      <div class="hero-txt">
+        <p class="hero-who"><b>Muhammet Emre Kemancı</b> <span lang="tr">Azimli bir genç</span><span lang="en">Young and determined</span></p>
+        <h1 class="hero-h">
+          <span lang="tr"><span class="ln">YAZILIM&nbsp;<i class="pi" data-i="ring"></i></span><span class="ln">GELİŞTİRİCİ<span class="acid">.</span></span></span>
+          <span lang="en"><span class="ln">SOFTWARE&nbsp;<i class="pi" data-i="ring"></i></span><span class="ln">DEVELOPER<span class="acid">.</span></span></span>
+        </h1>
+        <p class="hero-role"><i class="pi" data-i="burst"></i><span lang="tr">Entegrasyon, deploy ve canlı ortam desteği</span><span lang="en">Integration, deployment and production support</span></p>
+        <p class="hero-p"><span lang="tr">İstanbul'da yazılım geliştiriciyim. Mobilde Flutter ve Swift, backend'de .NET ile çalışıyorum.</span><span lang="en">I'm a software developer based in Istanbul, working across mobile (Flutter, Swift) and backend (.NET).</span></p>
+        <div class="cta">
+          <a href="#projeler" class="btn btn-light"><span lang="tr">Projelerime bak</span><span lang="en">See my projects</span> <span aria-hidden="true">↗</span></a>
+          <a href="cv/Muhammet_Emre_Kemanci_CV.pdf" class="btn btn-ghost" lang="tr" download>CV'mi indir <span aria-hidden="true">↓</span></a>
+          <a href="cv/Muhammet_Emre_Kemanci_CV_EN.pdf" class="btn btn-ghost" lang="en" download>Download my CV <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+
+      <a href="#iletisim" class="badge" data-t-aria="badge">
+        <svg viewBox="0 0 200 200" aria-hidden="true">
+          <defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+          <text lang="tr" class="badge-tr"><textPath href="#circ" textLength="484" lengthAdjust="spacing">YENİ FIRSATLARA AÇIK ✳ İSTANBUL ✳</textPath></text>
+          <text lang="en" class="badge-en"><textPath href="#circ" textLength="484" lengthAdjust="spacing">OPEN TO NEW OPPORTUNITIES ✳ ISTANBUL ✳</textPath></text>
+        </svg>
+        <span class="badge-c" aria-hidden="true">↗</span>
+      </a>
+
+      <div class="stage">
+        <canvas id="hero-emre" class="sprite sprite-hero" width="30" height="60" role="img" data-t-aria="sprite"></canvas>
+        <a href="#hakkimda" class="tag tag-a"><span lang="tr">Hakkımda</span><span lang="en">About me</span> <span aria-hidden="true">↗</span></a>
+        <a href="#projeler" class="tag tag-b"><span lang="tr">Şu an: Diceborn</span><span lang="en">Now: Diceborn</span> <i class="pi" data-i="spark"></i></a>
+        <p class="hint px" aria-hidden="true"><span lang="tr">Emre'ye tıkla</span><span lang="en">Click Emre</span></p>
+      </div>
+    </section>
+
+    <div class="marquee tilt" aria-hidden="true">
+      <div class="mq"><span>FLUTTER ✳ SWIFT ✳ KOTLIN ✳ .NET ✳ ASP.NET CORE ✳ UNITY ✳ SUPABASE ✳ FIREBASE ✳ POSTGRESQL ✳&nbsp;</span><span>FLUTTER ✳ SWIFT ✳ KOTLIN ✳ .NET ✳ ASP.NET CORE ✳ UNITY ✳ SUPABASE ✳ FIREBASE ✳ POSTGRESQL ✳&nbsp;</span></div>
+    </div>
+
+    <!-- NEYE ÖNEM VERİRİM -->
+    <section class="statement frame" data-t-aria="statement">
+      <p class="st" lang="tr">KODDA EN ÇOK ÖNEM VERDİĞİM ŞEY YAPISI <i class="pi" data-i="burst"></i> <em>NET KATMANLAR,</em> KÜÇÜK VE <em>TEST EDİLEBİLİR</em> PARÇALAR, DEĞİŞİKLİĞİ <em>UCUZLATAN</em> SINIRLAR.</p>
+      <p class="st" lang="en">WHAT I CARE ABOUT MOST IS HOW CODE IS STRUCTURED <i class="pi" data-i="burst"></i> <em>CLEAR LAYERS,</em> SMALL <em>TESTABLE</em> PIECES AND BOUNDARIES THAT MAKE CHANGE <em>CHEAP.</em></p>
+    </section>
+
+    <!-- HAKKIMDA -->
+    <section class="about frame" id="hakkimda">
+      <div class="about-txt">
+        <h2 class="h2 reveal"><span lang="tr">HAKKIMDA</span><span lang="en">ABOUT</span>&nbsp;<i class="pi" data-i="plus"></i></h2>
+        <p class="lead"><span lang="tr">Şu an mobil, backend ve full-stack rollere açığım.</span><span lang="en">I'm currently open to mobile, backend and full-stack roles.</span></p>
+
+        <h3 class="eyebrow px"><span lang="tr">Sevdiğim mimariler</span><span lang="en">Architectures I like</span></h3>
+        <ul class="chips">
+          <li>Clean Architecture</li><li>DDD</li><li>MVVM</li><li>Feature-First</li>
+          <li><span lang="tr">Modüler tasarım</span><span lang="en">Modular design</span></li>
+          <li>SOLID</li><li>Dependency Injection</li><li>Repository Pattern</li>
+        </ul>
+
+        <h3 class="eyebrow px"><span lang="tr">Kullandığım teknolojiler</span><span lang="en">Tech I use</span></h3>
+        <dl class="stack">
+          <div><dt class="px"><span lang="tr">Mobil</span><span lang="en">Mobile</span></dt><dd>Flutter (Dart) · Swift · SwiftUI · UIKit · Kotlin</dd></div>
+          <div><dt class="px">Backend</dt><dd>C# · .NET · ASP.NET Core · REST API</dd></div>
+          <div><dt class="px"><span lang="tr">Veri</span><span lang="en">Data</span></dt><dd>PostgreSQL · MySQL · SQLite · Supabase · Firebase · Core Data</dd></div>
+          <div><dt class="px"><span lang="tr">Deploy ve operasyon</span><span lang="en">Deploy and ops</span></dt><dd>GitHub Actions · Fastlane · App Store Connect · Google Play Console · Sentry · gitleaks · Docker</dd></div>
+          <div><dt class="px"><span lang="tr">Oyun ve 3D</span><span lang="en">Games and 3D</span></dt><dd>Unity · Blender</dd></div>
+          <div><dt class="px"><span lang="tr">Araçlar</span><span lang="en">Tools</span></dt><dd>Git · Jira · Postman · Claude Code · Cursor</dd></div>
+        </dl>
+
+        <h3 class="eyebrow px"><span lang="tr">Çalıştığım yerler</span><span lang="en">Where I've worked</span></h3>
+        <ol class="jobs">
+          <li class="job">
+            <span class="job-d px"><span lang="tr">Kas 2025 – Eyl 2026</span><span lang="en">Nov 2025 – Sep 2026</span></span>
+            <span class="job-n">Sirius Interactive</span>
+            <span class="job-r"><span lang="tr">Yazılım geliştirme uzmanı (mobil)</span><span lang="en">Software development specialist (mobile)</span></span>
+          </li>
+          <li class="job">
+            <span class="job-d px"><span lang="tr">Eki 2023 – Oca 2024</span><span lang="en">Oct 2023 – Jan 2024</span></span>
+            <span class="job-n">Teknosa</span>
+            <span class="job-r"><span lang="tr">UX ve CRO stajyeri</span><span lang="en">UX &amp; CRO intern</span></span>
+          </li>
+          <li class="job">
+            <span class="job-d px"><span lang="tr">Haz – Ağu 2022</span><span lang="en">Jun – Aug 2022</span></span>
+            <span class="job-n">MIG Teknoloji</span>
+            <span class="job-r"><span lang="tr">Yazılım stajyeri</span><span lang="en">Software intern</span></span>
+          </li>
+        </ol>
+
+        <h3 class="eyebrow px"><span lang="tr">Eğitim</span><span lang="en">Education</span></h3>
+        <ol class="jobs">
+          <li class="job">
+            <span class="job-d px"><span lang="tr">Eki 2026 – devam</span><span lang="en">Oct 2026 – now</span></span>
+            <span class="job-n">İstanbul Üniversitesi AUZEF</span>
+            <span class="job-r"><span lang="tr">Yönetim Bilişim Sistemleri, lisans</span><span lang="en">Management Information Systems, bachelor's</span></span>
+          </li>
+          <li class="job">
+            <span class="job-d px"><span lang="tr">Eki 2021 – Oca 2024</span><span lang="en">Oct 2021 – Jan 2024</span></span>
+            <span class="job-n">Bolu Abant İzzet Baysal Üniversitesi</span>
+            <span class="job-r"><span lang="tr">Bilgisayar Programcılığı, önlisans</span><span lang="en">Computer Programming, associate degree</span></span>
+          </li>
+        </ol>
+
+        <h3 class="eyebrow px"><span lang="tr">Sertifikalar</span><span lang="en">Certificates</span></h3>
+        <ol class="jobs">
+          <li class="job">
+            <span class="job-d px"><span lang="tr">Kas 2026</span><span lang="en">Nov 2026</span></span>
+            <span class="job-n"><span lang="tr">Prompt Mühendisliği</span><span lang="en">Prompt Engineering</span></span>
+            <span class="job-r"><span lang="tr">Turkcell Akademi · Geleceği Yazanlar, sınavla başarı belgesi</span><span lang="en">Turkcell Akademi · Geleceği Yazanlar, certificate by exam</span></span>
+          </li>
+          <li class="job">
+            <span class="job-d px">2025</span>
+            <span class="job-n"><span lang="tr">iOS ile Mobil Programlama Bootcamp</span><span lang="en">iOS Mobile Programming Bootcamp</span></span>
+            <span class="job-r"><span lang="tr">YETGİM &amp; Techcareer.net · 56 saat · Swift, UIKit, Core Data, MVVM</span><span lang="en">YETGİM &amp; Techcareer.net · 56 hours · Swift, UIKit, Core Data, MVVM</span></span>
+          </li>
+          <li class="job">
+            <span class="job-d px"><span lang="tr">Şub 2025</span><span lang="en">Feb 2025</span></span>
+            <span class="job-n"><span lang="tr">SwiftUI ile iOS Uygulama Geliştirme</span><span lang="en">iOS App Development with SwiftUI</span></span>
+            <span class="job-r"><span lang="tr">Udemy · 50 saat</span><span lang="en">Udemy · 50 hours</span></span>
+          </li>
+        </ol>
+      </div>
+      <div class="about-fig">
+        <canvas id="about-emre" class="sprite sprite-about" width="30" height="60" aria-hidden="true"></canvas>
+      </div>
+    </section>
+
+    <!-- PROJELER: kaydırdıkça üst üste binen kartlar -->
+    <section class="projects frame" id="projeler">
+      <h2 class="h2 reveal"><span lang="tr">PROJELERİM</span><span lang="en">MY PROJECTS</span>&nbsp;<i class="pi" data-i="grid"></i></h2>
+
+      <div class="cards">
+        <article class="card work" style="--i:0">
+          <div class="card-b">
+            <p class="card-top px"><span class="card-n">01</span><span><span lang="tr">Kendi ürünüm</span><span lang="en">My own product</span> · App Store</span></p>
+            <h3>DOABLE</h3>
+            <p class="card-p"><span lang="tr">Görev ve gün asistanı. Baştan sona kendi ürünüm.</span><span lang="en">A task and day planner. My own product, end to end.</span></p>
+            <ul class="dots">
+              <li><span lang="tr">Apple, Google ve e-posta koduyla giriş (Supabase Auth)</span><span lang="en">Sign in with Apple, Google or an email code (Supabase Auth)</span></li>
+              <li><span lang="tr">Çevrimdışı çalışır: veriler cihazda drift (SQLite), Supabase ile eşitlenir</span><span lang="en">Works offline: data lives on device in drift (SQLite) and syncs with Supabase</span></li>
+              <li><span lang="tr">iOS'ta Swift ile WidgetKit widget'ları ve native sekme çubuğu, Android'de Kotlin widget'ları</span><span lang="en">WidgetKit widgets and a native tab bar in Swift on iOS, home screen widgets in Kotlin on Android</span></li>
+              <li><span lang="tr">86 test dosyası; CI'da format, analiz, test ve gitleaks</span><span lang="en">86 test files; CI runs format, analyze, tests and gitleaks</span></li>
+            </ul>
+            <ul class="chips"><li>Flutter</li><li>Riverpod</li><li>go_router</li><li>Clean Architecture</li><li>MVVM</li><li>Supabase</li><li>Crashlytics</li><li>FCM</li></ul>
+            <a class="btn btn-acid" href="https://apps.apple.com/app/id6839733258" target="_blank" rel="noopener"><span lang="tr">App Store'da gör</span><span lang="en">View on the App Store</span> <span aria-hidden="true">↗</span></a>
+          </div>
+          <figure class="card-fig fig-tall">
+            <canvas class="dither" data-scene="doable" aria-hidden="true"></canvas>
+            <div class="shots">
+              <img class="shot shot-a" src="img/doable/home-light.webp" width="600" height="1334" loading="lazy" decoding="async" alt="Doable ana ekranı, açık tema" data-t-alt="doableLight">
+              <img class="shot shot-b" src="img/doable/home-dark.webp" width="600" height="1334" loading="lazy" decoding="async" alt="Doable ana ekranı, koyu tema" data-t-alt="doableDark">
+            </div>
+            <figcaption class="fig-cap px"><span id="doable-clock">--:--</span> <span lang="tr">gökyüzü senin saatinle</span><span lang="en">sky on your clock</span></figcaption>
+            <canvas class="sprite card-emre" width="30" height="60" data-prop="phone" aria-hidden="true"></canvas>
+          </figure>
+        </article>
+
+        <article class="card work" style="--i:1">
+          <div class="card-b">
+            <p class="card-top px"><span class="card-n">02</span><span class="live"><span class="dot" aria-hidden="true"></span><span lang="tr">Üzerinde çalışıyorum</span><span lang="en">In progress</span></span></p>
+            <h3>DICEBORN</h3>
+            <p class="card-p"><span lang="tr">D&amp;D ve FRP için gerçekçi 3D zar atma uygulaması.</span><span lang="en">A realistic 3D dice roller for D&amp;D and tabletop RPGs.</span></p>
+            <ul class="dots">
+              <li><span lang="tr">Fizikte yapay kuvvet yok: yalnızca yerçekimi ve temas, gerçek birimlerle</span><span lang="en">No fake forces in the physics: only gravity and contact, in real units</span></li>
+              <li><span lang="tr">Sürükleyip fırlat ya da telefonu salla; her yüzeyde ayrı ses ve titreşim</span><span lang="en">Drag and throw or shake the phone; each surface has its own sound and haptics</span></li>
+              <li><span lang="tr">d4'ten d100'e zar modelleri Blender betikleriyle üretiliyor</span><span lang="en">Dice models from d4 to d100 are generated with Blender scripts</span></li>
+              <li><span lang="tr">Şu an zar setleri ve masa temaları üzerinde çalışıyorum</span><span lang="en">Currently working on dice sets and table themes</span></li>
+            </ul>
+            <ul class="chips"><li>Unity 6</li><li>URP</li><li>C#</li><li>Blender (bpy)</li><li>iOS</li><li>Android</li></ul>
+          </div>
+          <figure class="card-fig fig-tall">
+            <img class="fig-img" src="img/diceborn/dice.webp" width="1000" height="725" loading="lazy" decoding="async" alt="Diceborn: masada farklı zar setleri" data-t-alt="diceborn">
+            <canvas class="sprite card-emre" width="30" height="60" data-prop="d20" aria-hidden="true"></canvas>
+          </figure>
+        </article>
+
+        <article class="card work" style="--i:2">
+          <div class="card-b">
+            <p class="card-top px"><span class="card-n">03</span><span><span lang="tr">Açık kaynak</span><span lang="en">Open source</span></span></p>
+            <h3>URLSHORTENER</h3>
+            <p class="card-p"><span lang="tr">Linkleri kısaltan ve her kısa linkin kaç kez tıklandığını tutan servis.</span><span lang="en">A service that shortens links and tracks how often each one is clicked.</span></p>
+            <ul class="dots">
+              <li><span lang="tr">DDD katmanları: Domain, Application, Infrastructure, Api</span><span lang="en">DDD layers: Domain, Application, Infrastructure, Api</span></li>
+              <li><span lang="tr">Tıklamalar ayrı kayıt: aynı anda gelen 100 tıklamanın 100'ü sayılır</span><span lang="en">Clicks are separate records: 100 concurrent clicks all get counted</span></li>
+              <li><span lang="tr">Beklenen hatalar exception değil, Result olarak döner</span><span lang="en">Expected failures return a Result instead of throwing</span></li>
+              <li><span lang="tr">Domain, Application ve mimari testleri</span><span lang="en">Domain, application and architecture tests</span></li>
+            </ul>
+            <ul class="chips"><li>.NET 10</li><li>ASP.NET Core</li><li>EF Core</li><li>SQLite</li><li>DDD</li><li>xUnit</li></ul>
+            <a class="btn btn-ghost" href="https://github.com/emrekemanc/UrlShortener" target="_blank" rel="noopener"><span lang="tr">Kodu GitHub'da gör</span><span lang="en">View the code on GitHub</span> <span aria-hidden="true">↗</span></a>
+          </div>
+          <figure class="card-fig fig-tall fig-term">
+            <canvas class="dither" data-scene="url" aria-hidden="true"></canvas>
+            <figcaption class="fig-cap px"><span lang="tr">Yerelde çalıştırılan gerçek çıktı</span><span lang="en">Real output from a local run</span></figcaption>
+            <div class="term">
+              <p class="term-bar px"><i></i><i></i><i></i><span>URLSHORTENER.API</span></p>
+<pre><code><span class="c">$ curl -X POST /api/short-urls \
+  -d '{"url":"https://github.com/emrekemanc",
+       "customCode":"emre"}'</span>
+<span class="ok">201 Created</span>
+<span class="c">$ curl -i /emre</span>
+<span class="ok">302 Found</span> → https://github.com/emrekemanc
+<span class="c">$ seq 100 | xargs -P100 -I{} curl -s /load</span>
+<span class="c">$ curl /api/short-urls/load</span>
+{ "visitCount": <span class="ok">100</span>, … }
+<span class="c">$ curl -X POST … '{"customCode":"emre"}'</span>
+<span class="err">409 Conflict</span> ShortUrl.CodeAlreadyTaken
+<span class="c">$ curl -X DELETE /api/short-urls/emre</span>
+<span class="ok">204 No Content</span>
+<span class="c">$ curl -i /emre</span>
+<span class="err">410 Gone</span></code></pre>
+            </div>
+            <canvas class="sprite card-emre" width="30" height="60" data-prop="laptop" aria-hidden="true"></canvas>
+          </figure>
+        </article>
+
+        <article class="card work" style="--i:3">
+          <div class="card-b">
+            <p class="card-top px"><span class="card-n">04</span><span><span lang="tr">Şirkette çalıştığım uygulamalar</span><span lang="en">Apps I worked on at the company</span></span></p>
+            <h3 class="h3-long">NARAA · LOOPY · <span class="nw">TWINS AQUARISTIC</span></h3>
+            <p class="card-p"><span lang="tr">Bileşenleri kodladım, çıkan sorunlara çözüm ürettim, API entegrasyonlarına destek oldum. Projelerin kurulumunu ve altyapısını ben yaptım.</span><span lang="en">I built components, solved the problems that came up and helped with API integrations. I set up the projects and their infrastructure.</span></p>
+            <ul class="dots">
+              <li><span lang="tr">Hata takibi: Firebase Crashlytics, Sentry</span><span lang="en">Crash reporting: Firebase Crashlytics, Sentry</span></li>
+              <li><span lang="tr">Push bildirimleri: Firebase Cloud Messaging</span><span lang="en">Push notifications: Firebase Cloud Messaging</span></li>
+              <li><span lang="tr">Giriş: Supabase Auth · SMS doğrulama: Twilio OTP</span><span lang="en">Auth: Supabase Auth · SMS verification: Twilio OTP</span></li>
+              <li><span lang="tr">Abonelikler: RevenueCat</span><span lang="en">Subscriptions: RevenueCat</span></li>
+            </ul>
+            <ul class="chips"><li>Flutter</li><li>Riverpod</li><li>Firebase</li><li>Sentry</li><li>Supabase</li><li>RevenueCat</li><li>Twilio</li></ul>
+          </div>
+          <figure class="card-fig">
+            <canvas class="dither" data-scene="sirius" aria-hidden="true"></canvas>
+            <canvas class="sprite card-emre" width="30" height="60" data-prop="rocket" aria-hidden="true"></canvas>
+          </figure>
+        </article>
+      </div>
+    </section>
+
+    <div class="marquee tilt-r" aria-hidden="true">
+      <div class="mq mq-slow"><span>IOS ▪ ANDROID ▪ GITHUB ACTIONS ▪ FASTLANE ▪ DOCKER ▪ SENTRY ▪ REST API ▪ MYSQL ▪ SQLITE ▪ POSTMAN ▪&nbsp;</span><span>IOS ▪ ANDROID ▪ GITHUB ACTIONS ▪ FASTLANE ▪ DOCKER ▪ SENTRY ▪ REST API ▪ MYSQL ▪ SQLITE ▪ POSTMAN ▪&nbsp;</span></div>
+    </div>
+
+    <!-- HOBİLER -->
+    <section class="hobbies frame" id="hobiler">
+      <h2 class="h2 reveal"><span lang="tr">HOBİLER</span><span lang="en">HOBBIES</span>&nbsp;<i class="pi" data-i="spark"></i></h2>
+      <ul class="slots">
+        <li class="slot"><span class="slot-box" data-inv="books"></span><span class="slot-l px"><span lang="tr">Kitap</span><span lang="en">Books</span></span></li>
+        <li class="slot"><span class="slot-box" data-inv="map"></span><span class="slot-l px"><span lang="tr">Tarih</span><span lang="en">History</span></span></li>
+        <li class="slot"><span class="slot-box" data-inv="d20"></span><span class="slot-l px">D<span class="amp">&amp;</span>D</span></li>
+        <li class="slot"><span class="slot-box" data-inv="lego"></span><span class="slot-l px">LEGO</span></li>
+        <li class="slot"><span class="slot-box" data-inv="run"></span><span class="slot-l px"><span lang="tr">Koşu</span><span lang="en">Running</span></span></li>
+        <li class="slot"><span class="slot-box" data-inv="metal"></span><span class="slot-l px">Metal</span></li>
+        <li class="slot"><span class="slot-box" data-inv="coffee"></span><span class="slot-l px"><span lang="tr">Kahve</span><span lang="en">Coffee</span></span></li>
+        <li class="slot"><span class="slot-box" data-inv="video"></span><span class="slot-l px">Video</span></li>
+      </ul>
+    </section>
+
+    <!-- İLETİŞİM -->
+    <section class="contact frame" id="iletisim">
+      <h2 class="h2 huge reveal"><span lang="tr">BANA<br>ULAŞ<span class="acid">.</span></span><span lang="en">GET IN<br>TOUCH<span class="acid">.</span></span></h2>
+      <canvas id="contact-emre" class="sprite sprite-contact" width="30" height="60" aria-hidden="true"></canvas>
+      <ul class="links">
+        <li>
+          <a href="mailto:k.emre.k25@gmail.com"><span class="px"><span lang="tr">E-posta</span><span lang="en">Email</span></span><b>k.emre.k25@gmail.com</b><i aria-hidden="true">↗</i></a>
+          <button type="button" class="copy px" data-copy="k.emre.k25@gmail.com" data-t="copy">Kopyala</button>
+        </li>
+        <li>
+          <a href="cv/Muhammet_Emre_Kemanci_CV.pdf" lang="tr" download><span class="px">CV</span><b>PDF olarak indir</b><i aria-hidden="true">↓</i></a>
+          <a href="cv/Muhammet_Emre_Kemanci_CV_EN.pdf" lang="en" download><span class="px">CV</span><b>Download as PDF</b><i aria-hidden="true">↓</i></a>
+        </li>
+        <li><a href="https://github.com/emrekemanc" target="_blank" rel="noopener"><span class="px">GITHUB</span><b>emrekemanc</b><i aria-hidden="true">↗</i></a></li>
+        <li><a href="https://www.linkedin.com/in/muhammet-emre-kemanci" target="_blank" rel="noopener"><span class="px">LINKEDIN</span><b>muhammet-emre-kemanci</b><i aria-hidden="true">↗</i></a></li>
+        <li><a href="https://medium.com/@k.emre.k25" target="_blank" rel="noopener"><span class="px">MEDIUM</span><b>@k.emre.k25</b><i aria-hidden="true">↗</i></a></li>
+      </ul>
+      <p id="copy-status" class="sr" role="status"></p>
+    </section>
+  </main>
+
+  <footer class="foot page frame">
+    <p>© 2026 Muhammet Emre Kemancı</p>
+    <a href="#top" class="px"><span lang="tr">Başa dön</span><span lang="en">Back to top</span> ↑</a>
+  </footer>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
