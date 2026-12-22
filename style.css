@@ -12,7 +12,7 @@
   --acid-hi: #dcff66;
   --f-d: 'Archivo', system-ui, sans-serif;
   --f-b: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  --f-px: 'Silkscreen', ui-monospace, monospace;
+  --f-px: 'Bitcount Single', ui-monospace, monospace;
   /* Kritik sönümlü yay hissi: hızlı başlar, taşmadan oturur */
   --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
   --gut: clamp(0.75rem, 2.5vw, 2rem);
@@ -54,8 +54,8 @@ a, button, .stage { cursor: var(--cur-h, pointer); }
 .acid { color: var(--acid); }
 .nw { white-space: nowrap; }
 .px {
-  font-family: var(--f-px);
-  font-size: 0.8125rem;
+  font-family: var(--f-px); /* Türkçe harfleri tam olan piksel font */
+  font-size: 0.875rem;
   font-weight: 400;
   line-height: 1.4;
   letter-spacing: 0.04em;
@@ -121,7 +121,7 @@ html[lang="en"] .seg-i { transform: translateX(100%); }
   position: relative; z-index: 1;
   min-width: 2.6rem; min-height: 2.6rem; padding: 0 0.6rem;
   appearance: none; border: 0; background: none;
-  color: var(--mute); font-family: var(--f-px); font-size: 0.75rem;
+  color: var(--mute); font-family: var(--f-px); font-size: 0.8125rem;
   transition: color 0.2s;
   -webkit-tap-highlight-color: transparent;
 }
@@ -184,7 +184,7 @@ html[lang="en"] .seg-i { transform: translateX(100%); }
 .hero-txt { align-self: center; }
 .hero-who { display: flex; flex-wrap: wrap; gap: 0.5rem 0.9rem; align-items: baseline; margin: 0 0 1.5rem; }
 .hero-who b { font-weight: 600; }
-.hero-who span { color: var(--acid); font-family: var(--f-px); font-size: 0.75rem; letter-spacing: 0.04em; text-transform: uppercase; }
+.hero-who span { color: var(--acid); font-family: var(--f-px); font-size: 0.8125rem; letter-spacing: 0.04em; text-transform: uppercase; }
 
 .hero-h {
   margin: 0;
@@ -193,6 +193,8 @@ html[lang="en"] .seg-i { transform: translateX(100%); }
   line-height: 0.88; letter-spacing: -0.025em;
 }
 .hero-h .ln { display: block; white-space: nowrap; }
+/* Türkçe İ noktaları üst satıra değmesin */
+.hero-h [lang="tr"] .ln + .ln { margin-top: 0.13em; }
 .hero-role {
   display: flex; align-items: center; gap: 0.65rem;
   margin: 1.5rem 0 0;
@@ -270,6 +272,7 @@ html[lang="en"] .seg-i { transform: translateX(100%); }
   line-height: 0.9; letter-spacing: -0.025em;
 }
 .h2.huge { font-size: clamp(3.5rem, 12vw, 11rem); line-height: 0.84; }
+.why .h2 [lang="tr"] { line-height: 1.03; }
 .eyebrow { margin: 2.25rem 0 0.9rem; color: var(--mute); }
 
 /* ---------- Neye önem veririm: kaydırdıkça yanan kelimeler ---------- */
@@ -547,6 +550,7 @@ html[lang="en"] .seg-i { transform: translateX(100%); }
 @media (max-width: 760px) {
   .nav-cta { display: none; }
   .hero { grid-template-columns: 1fr; padding-top: 7rem; gap: 3.5rem; }
+  .card-top, .fig-cap { font-size: 0.78rem; letter-spacing: 0; }
   .hero-h { font-size: clamp(2rem, 9.4vw, 4rem); }
   .badge { top: auto; bottom: 1.5rem; right: var(--in); width: 6rem; }
   .stage { justify-self: start; margin-left: 30%; }
