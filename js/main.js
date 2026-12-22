@@ -231,6 +231,16 @@ function onScroll() {
 addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
 addEventListener('resize', onScroll);
 
+/* ---------- Mülakat ---------- */
+const asks = $$('.ask-i');
+asks.forEach((li) => $('.ask-q', li).addEventListener('click', () => {
+  if (li.classList.contains('on')) return;
+  const q = $('.ask-q', li), y = q.getBoundingClientRect().top;
+  asks.forEach((o) => { const on = o === li; o.classList.toggle('on', on); $('.ask-q', o).setAttribute('aria-expanded', String(on)); });
+  // Üstteki cevap kapanınca tıklanan soru yerinden kaymasın
+  scrollBy({ top: q.getBoundingClientRect().top - y, behavior: 'instant' });
+}));
+
 /* ---------- Çekiçli cüce ---------- */
 import('./pet.js').then((m) => m.mountPet({ reduced }));
 
